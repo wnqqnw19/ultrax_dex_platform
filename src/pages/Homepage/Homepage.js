@@ -5,7 +5,7 @@ const Homepage = () => {
     <div className="container-fluid padding0">
       <main>
         <div id="focus-top">
-          <img className="light2" src="images/robot.png?v=1.0.0" alt="robot" />
+          <img className="light2" src="./images/robot.png" alt="robot" />
           <div className="container">
             <div className="row">
               <div className="col-12 col-sm-9 col-md-8 col-xl-7">
