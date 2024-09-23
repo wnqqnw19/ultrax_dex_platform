@@ -1,0 +1,41 @@
+/* ================= MAIN ================= */
+#focus-top {
+    background: var(--dark) url("../images/layer.svg?v=1.0.0") no-repeat center -100px;
+    background-size: 100%;
+    padding: 180px 0 100px;
+    margin-top: 0;
+    color: var(--white);
+  }
+  
+  #focus-top h1 {
+    font-family: var(--font_b);
+    font-size: 70px;
+    line-height: 76px;
+    color: var(--white);
+  }
+  
+  #focus-top h1 span {
+    color: var(--blue);
+  }
+  
+  #focus-top p {
+    font-size: 22px;
+    color: var(--text);
+    font-family: var(--font_m);
+    margin-bottom: 60px;
+    line-height: 1.5;
+  }
+
+
+.light2 {
+    position: absolute;
+    content: "";
+    top: 0;
+    right: -10%;
+    width: 967px;
+    height: 974px;
+    opacity: 1;
+    z-index: 0;
+    -webkit-animation: flashAnim linear 4s infinite;
+    animation: flashAnim linear 4s infinite;
+  }
