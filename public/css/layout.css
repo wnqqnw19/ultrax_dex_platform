@@ -25,7 +25,10 @@
     margin-bottom: 60px;
     line-height: 1.5;
   }
-
+  
+.a_01 {
+  animation-delay: 0.1s;
+}
 
 .light2 {
     position: absolute;
