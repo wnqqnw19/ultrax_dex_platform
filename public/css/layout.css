@@ -30,6 +30,10 @@
   animation-delay: 0.1s;
 }
 
+.a_05 {
+  animation-delay: 0.5s;
+}
+
 .light2 {
     position: absolute;
     content: "";
@@ -42,3 +46,27 @@
     -webkit-animation: flashAnim linear 4s infinite;
     animation: flashAnim linear 4s infinite;
   }
+
+.group-btn a {
+  margin-right: 5px;
+}
+
+
+.btn-a {
+  padding: 10px 55px;
+  border-radius: 50px !important;
+  font-size: 18px;
+  font-family: var(--font_m);
+  position: relative;
+  display: inline-block;
+}
+
+.btn-a:hover {
+  box-shadow: 0 5px 20px var(--blue);
+}
+
+.btn-blue {
+  background: var(--blue) !important;
+  color: var(--white) !important;
+  border: 1px solid var(--blue);
+}
