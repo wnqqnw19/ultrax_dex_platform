@@ -1,3 +1,11 @@
 container-fluid {
     overflow-x: hidden;
 }
+
+.content-width{
+    padding:0 15px;
+}
+
+.information article{
+    margin-bottom:25px;
+}

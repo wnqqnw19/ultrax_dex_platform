@@ -21,6 +21,23 @@ const Homepage = () => {
                   <span className="btn-a btn-blue">START TRADING</span>
                 </div>
               </div>
+              <div className="col-12 col-sm-3 col-md-4 col-xl-5"></div>
+            </div>
+          </div>
+        </div>
+
+        <div className="content-width">
+          <div className="information">
+            <div className="row">
+              <div className="col-12 col-sm-6 col-xl-3 animate a_06">
+                <article>
+                  <img src="images/icon-01.png" alt="Trading volume" />
+                  <h6>
+                    Total trading volume
+                    <strong>2,323,323,000</strong>
+                  </h6>
+                </article>
+              </div>
             </div>
           </div>
         </div>
