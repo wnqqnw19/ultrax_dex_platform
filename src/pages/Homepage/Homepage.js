@@ -38,6 +38,15 @@ const Homepage = () => {
                   </h6>
                 </article>
               </div>
+
+              <div className="col-12 col-sm-6 col-xl-3 animate a_07">
+                <article>
+                  <img src="images/icon-02.png" alt="Total fees" />
+                  <h6>
+                    Total fees <span>$5,000,000</span>
+                  </h6>
+                </article>
+              </div>
             </div>
           </div>
         </div>
