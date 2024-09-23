@@ -13,6 +13,10 @@ const Homepage = () => {
                   <span className="animate a_02">UltraX</span> is Decentralized
                   Perpetual <span className="animate a_03">Exchange</span>
                 </h1>
+                <p className="animate a_04">
+                  Trade BTC, ETH, FTM, OP and other top cryptocurrencies with up to 100x leverage directly from your
+                  wallet.
+                </p>
               </div>
             </div>
           </div>
